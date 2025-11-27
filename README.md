@@ -24,26 +24,9 @@ A modern, interactive portfolio website showcasing AI/ML projects, work experien
 2. Open `index.html` in your browser
 3. That's it! No build process required.
 
-## 🌐 Deploy to Vercel
 
-### Option 1: Using Vercel CLI
 
-1. Install Vercel CLI globally:
-   ```bash
-   npm install -g vercel
-   ```
-
-2. Navigate to the project directory:
-   ```bash
-   cd c:\Users\siddh\OneDrive\Desktop\my_portfolio
-   ```
-
-3. Deploy to Vercel:
-   ```bash
-   vercel --prod
-   ```
-
-4. Follow the prompts:
+. Follow the prompts:
    - Set up and deploy: Yes
    - Which scope: Select your account
    - Link to existing project: No
@@ -51,43 +34,7 @@ A modern, interactive portfolio website showcasing AI/ML projects, work experien
    - Directory: ./
    - Override settings: No
 
-### Option 2: Using Vercel Dashboard
 
-1. Go to [vercel.com](https://vercel.com)
-2. Sign in with GitHub, GitLab, or Bitbucket
-3. Click "Add New Project"
-4. Import your Git repository or drag and drop the project folder
-5. Vercel will automatically detect the settings
-6. Click "Deploy"
-
-### Option 3: Deploy from GitHub
-
-1. Push this project to a GitHub repository
-2. Go to [vercel.com](https://vercel.com) and sign in
-3. Click "Add New Project"
-4. Import your GitHub repository
-5. Vercel will auto-detect settings and deploy
-
-## 📝 Customization
-
-### Update Content
-
-- **Personal Info**: Edit the HTML in `index.html`
-- **Colors**: Modify CSS variables in `style.css` (`:root` section)
-- **Projects**: Update the projects section in `index.html`
-- **Skills**: Modify skill categories and progress bars
-
-### Change Color Scheme
-
-Edit the CSS variables in `style.css`:
-
-```css
-:root {
-    --accent-primary: #6366f1;  /* Primary accent color */
-    --accent-secondary: #8b5cf6; /* Secondary accent color */
-    /* ... other variables */
-}
-```
 
 ## 📱 Sections
 
@@ -122,3 +69,4 @@ Edit the CSS variables in `style.css`:
 ---
 
 Built with ❤️ for AI and Data Analytics
+
